@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.swp
+*.log
+*.sqlite*
+*.db
+instance/
+artifacts/
+.env
+env/
+venv/
+.venv/
+/__pycache__/
+/artifacts/
+/instance/
+
